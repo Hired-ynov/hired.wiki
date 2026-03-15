@@ -52,3 +52,12 @@ packages/
 - Les apps consomment des packages partages (`@repo/models`, `@repo/entities`, `@repo/rabbitmq-config`, etc.).
 - Le frontend consomme `@repo/ui` et `@repo/api`.
 - Les services backend reposent sur NestJS, TypeORM, et parfois RabbitMQ/Redis.
+
+## Qualité de code
+
+- Tests unitaires/integration: Jest
+- Lint statique: ESLint
+- Type checking: TypeScript
+- Securite: TruffleHog, Semgrep, `pnpm audit`
+- Performance frontend: Lighthouse
+- Regression visuelle: BackstopJS
