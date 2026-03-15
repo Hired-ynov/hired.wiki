@@ -17,7 +17,6 @@ Ce wiki couvre:
 - [Apps et services](03-Apps-et-services)
 - [Packages partages](04-Packages-partages)
 - [Pipeline CI/CD](05-Pipeline-CI-CD)
-- [Tests et qualite](06-Tests-et-qualite)
 
 ## Stack principale
 
